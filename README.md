@@ -10,6 +10,11 @@ SSM over CAN, using a **Tactrix OpenPort 2.0** cable on macOS (Linux should work
 fuel trim (Air/Fuel Correction #1) climbs to about +35% and only drops back after fuel cuts. The front A/F sensor reads flat 14.7 AFR
 while the rear O2 sensor reads rich. Replacing the front A/F sensor fixed it.*
 
+| Fault codes | Engine timing |
+|---|---|
+| ![Fault codes window: P0171 System too lean, with its freeze frame](docs/fault-codes.png) | ![Engine timing window: valve, injection and spark timing of all four cylinders over one 720° cycle](docs/engine-timing.png) |
+| *Codes with an explanation and the freeze frame, here from the live demo's emulated ECU.* | *One 720° cycle calculated from the same recording, at 2341 rpm with the intake cams advanced 29°.* |
+
 ## Features
 
 - **Live logging** of every SSM parameter the ECU reports as supported, charted in real
